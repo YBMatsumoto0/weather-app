@@ -1,0 +1,99 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* PAGE */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* APP CONTAINER */
+.container {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+/* SEARCH */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
+}
+
+button {
+  padding: 10px 14px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+button:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+}
+
+.card {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #facc15, #fde047);
+  color: #1f2933;
+  text-align: left;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.error {
+  margin-top: 10px;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.loading {
+  margin-top: 15px;
+  color: #2563eb;
+  font-weight: 600;
+}
